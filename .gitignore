@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+nltk_data/
+*.pdf
+*.txt
